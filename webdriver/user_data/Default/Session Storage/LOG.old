@@ -1,0 +1,16 @@
+2026/03/02-23:44:28.555 9fd0 Reusing MANIFEST /home/uday/Documents/Google-Image-Scraper/webdriver/user_data/Default/Session Storage/MANIFEST-000001
+2026/03/02-23:44:28.556 9fd0 Recovering log #8
+2026/03/02-23:44:28.564 9fd0 Level-0 table #11: started
+2026/03/02-23:44:28.573 9fd0 Level-0 table #11: 402787 bytes OK
+2026/03/02-23:44:28.578 9fd0 Delete type=0 #8
+2026/03/02-23:44:28.580 9fd2 Compacting 4@0 + 0@1 files
+2026/03/02-23:44:28.607 9fd2 Generated table #13@0: 19 keys, 588537 bytes
+2026/03/02-23:44:28.607 9fd2 Compacted 4@0 + 0@1 files => 588537 bytes
+2026/03/02-23:44:28.609 9fd2 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/03/02-23:44:28.610 9fd2 Delete type=2 #6
+2026/03/02-23:44:28.610 9fd2 Delete type=2 #9
+2026/03/02-23:44:28.610 9fd2 Delete type=2 #11
+2026/03/02-23:44:28.610 9fd2 Delete type=2 #3
+2026/03/02-23:44:53.790 9fd2 Level-0 table #15: started
+2026/03/02-23:44:53.803 9fd2 Level-0 table #15: 187595 bytes OK
+2026/03/02-23:44:53.807 9fd2 Delete type=0 #12
